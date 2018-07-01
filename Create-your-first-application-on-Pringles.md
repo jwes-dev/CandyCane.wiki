@@ -1,5 +1,3 @@
-#   Create your first application on Pringles
-
 Creating a web application is pretty simple on Pringles
 
 To keep it simple let's start with a student management
