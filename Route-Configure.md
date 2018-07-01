@@ -36,11 +36,11 @@ This is the default controller and it's method to call when nothing is specified
 This allows one query parameter to be passed as part of url without using the query
 example: 
 ```
-_/student/details?reg_no=123_
+/student/details?reg_no=123
 
 can be written as 
 
-_/student/details/123_
+/student/details/123
 
 and the reg_no can be accessed as $_GET["ID"]
 ```
