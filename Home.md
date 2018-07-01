@@ -9,6 +9,36 @@ $db = new AppDbContext();
 $db->MyTable->Find("username");
 ```
 
+
+### Fast dev
+
+```PHP
+class HomeController extends Controller
+{
+    public function Index()
+    {
+        $this->View();
+    }
+
+    public function Contact()
+    {
+        $this->View();
+    }
+
+    public function MyApiFunc()
+    {
+        Response::Write("Hello");
+    }
+
+    public function About()
+    {
+        $this->View();
+    }
+}
+```
+
+
+
 ### Multiple db contexts (debug/release/local/remote)
 
 ```JSON
