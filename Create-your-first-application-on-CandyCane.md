@@ -1,5 +1,3 @@
-#   Create your first application on CandyCane
-
 Creating a web application is pretty simple on CandyCane
 
 To keep it simple let's start with a student management
@@ -91,8 +89,8 @@ Then copy the below code onto the file
             Response::SetStatusCodeResult(502, "Bad Gateway");
             exit;
         }
-         global $ViewBag;
-         $ViewBag->Student = $student;
+         $this->ViewBag;
+         $this->ViewBag->Student = $student;
          $this->View();
      }
 
@@ -136,16 +134,16 @@ _Details.php_
 <div>
 <dl>
     <dt>Registration Number</dt>
-    <dd><?=$ViewBag->Student->StudentId?></dd>
+    <dd><?=$this->ViewBag->Student->StudentId?></dd>
 
     <dt>Name</dt>
-    <dd><?=$ViewBag->Student->Name?></dd>
+    <dd><?=$this->ViewBag->Student->Name?></dd>
 
     <dt>Course</dt>
-    <dd><?=$ViewBag->Student->Course?></dd>
+    <dd><?=$this->ViewBag->Student->Course?></dd>
 
     <dt>Email</dt>
-    <dd><?=$ViewBag->Student->Email?></dd>
+    <dd><?=$this->ViewBag->Student->Email?></dd>
 <dl>
 </div>
 ```
