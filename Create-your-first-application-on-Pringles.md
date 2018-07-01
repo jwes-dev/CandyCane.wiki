@@ -75,7 +75,7 @@ Then copy the below code onto the file
      public function SaveCreate()
      {
          $db = new AppDbContext();
-         $form = $this->get_POST(new Students())
+         $form = $this->get_POST(new Students());
          $db->Students->Add($form);
          Response::Redirect("~/Students/Details/".$form->StudentId);
      }
