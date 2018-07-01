@@ -1,4 +1,6 @@
-Creating a web application is pretty simple on Pringles
+#   Create your first application on CandyCane
+
+Creating a web application is pretty simple on CandyCane
 
 To keep it simple let's start with a student management
 
