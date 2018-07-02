@@ -1,8 +1,6 @@
-#   Create your first application on CandyCane
-
 Creating a web application is pretty simple on CandyCane
 
-To keep it simple let's start with a student management
+Let's start with a simple student management
 
 Run the below code in the SQL database
 ```SQL
@@ -77,7 +75,7 @@ Then copy the below code onto the file
      public function SaveCreate()
      {
          $db = new AppDbContext();
-         $form = $this->get_POST(new Students());
+         $form = Request::RequestData(new Students());
          $db->Students->Add($form);
          Response::Redirect("~/Students/Details/".$form->StudentId);
      }
@@ -85,7 +83,7 @@ Then copy the below code onto the file
      public function Details()
      {
          $db = new AppDbContext();
-         $student = $db->Students->Find($_GET["ID"]);
+         $student = $db->Students->Find($_REQUEST["ID"]);
          if($student == null)
          {
             Response::SetStatusCodeResult(502, "Bad Gateway");
