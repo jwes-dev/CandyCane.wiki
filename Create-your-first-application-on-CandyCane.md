@@ -172,4 +172,4 @@ if your application is hosted at _localhost/Apps/MyApp_ set _Apppath_ to _/Apps/
 
 #   That's it!!!
 
-####  Type _localhost/Apps/MyApp_ in your browser to access your application
+####  Type _localhost/Apps/MyApp_ in your browser to test your application
