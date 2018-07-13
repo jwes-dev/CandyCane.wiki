@@ -59,7 +59,7 @@ class HomeController extends Controller
     }
 ```
 
-### Virtual Path Enabled
+### Virtual Path
 
 ```PHP
     define("ROUTES", array(
