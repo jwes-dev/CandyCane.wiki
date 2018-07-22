@@ -1,6 +1,6 @@
 #   Filters
 
-Filters are a great way to filter your request brfire it even starts to work on the page.
+Filters are a great way to filter your request before it even starts to work on the page.
 
 For example let's say you want to check if an user is in logged in before allowing access to certain file or controller. In this case normally you'll have to write a code at the first line inside the function. This could make your code messy and confusing. You'll also have to re-write this code into all your functions.
 
