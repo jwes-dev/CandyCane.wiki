@@ -4,7 +4,7 @@ Filters are a great way to filter your request before it even starts to work on 
 
 For example let's say you want to check if an user is in logged in before allowing access to certain file or controller. In this case normally you'll have to write a code at the first line inside the function. This could make your code messy and confusing. You'll also have to re-write this code into all your functions.
 
-Using a Filters you can easily do this job by simply writing a couple of lines.
+Using a Filters, you can easily do this job by simply writing a couple of lines.
 
 Here is a simple filter example
 
@@ -40,9 +40,9 @@ _You can also do the same for individual methods_
 
 
 But let's say you want to have some arguements in the filter.
-Perhaps you want to allow filter based on different arguements for different methods
+Perhaps you want to filter based on different arguements for different methods
 
-The filter allows that too.
+The Filter allows that too.
 
 Here is an example
 
