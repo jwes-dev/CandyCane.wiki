@@ -106,7 +106,7 @@ Copy the below codes onto the respective files
 _Create.php_
 
 ```HTML
-<form action="/action_page.php">
+<form action="/Students/SaveCreate">
     <div class="form-group">
         <label for="StudentId">StudentId</label>
         <input type="text" class="form-control" id="StudentId" placeholder="Student Id" name="StudentId">
@@ -150,7 +150,7 @@ _Details.php_
 
 # Now before we test the application we need to set the configuration.
 
-Since we already set the database values in the App.config.json. we only need to set noe more value.
+Since we already set the database values in the App.config.json. we only need to set one more value.
 
 Set the _AppPath_ to your application folder with respect to the root of the server.
 
