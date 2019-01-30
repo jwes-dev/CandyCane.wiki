@@ -1,4 +1,4 @@
-# How to structure your model
+# How to structure your model class
 
 ## Models are useful in defining the structure of the database
 
