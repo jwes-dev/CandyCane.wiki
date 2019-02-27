@@ -96,5 +96,18 @@ Fetches n records (specified by $length) from the ith record (specified by $star
 
 _example_
 ```PHP
-$mypage = $db->Connection_Object->FindWhere(10, 10);
+$mypage = $db->Connection_Object->GetRange(10, 10);
+```
+
+### Table()
+
+_returns_
+an iterator to the collection containing the rows in the table
+
+_description_
+Fetches the entire table
+
+_example_
+```PHP
+$mypage = $db->Connection_Object->Table();
 ```
