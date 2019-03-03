@@ -24,8 +24,8 @@ The OnBeforeExecute is invoked before the page is created
 
 ### You can use it in the your controller simply by writing a DocComment
 ```PHP
-/** FILTERS
-Auth
+/**
+FILTER Auth
 */
 class MyController extends Controller
 {
@@ -61,16 +61,16 @@ class AuthFilter extends Filters
 ```PHP
 class MyController extends Controller
 {
-    /** FILTERS
-    Auth ["Admin"]
+    /**
+    FILTER Auth ["Admin"]
     */
     public function Control()
     {
         $this->View();
     }
 
-    /** FILTERS
-    Auth ["Employee"]
+    /**
+    FILTER Auth ["Employee"]
     */
     public function Worker()
     {
